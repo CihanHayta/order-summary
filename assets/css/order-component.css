@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #E0E8FF;
+}
+
+.container{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    margin-top: 102px;
+    margin-inline: 495px;
+}
+
+.Card{
+    background-color: white;
+    width: 450px;
+    height: 650px;
+    border-radius: 20px;
+}
+
+.Card img {
+    margin-bottom: 56px;
+}
+
+
+.texts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-text{
+    font-size: 28px;
+    line-height: 100%;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.desc{
+    color: rgba(113, 127, 166, 1);
+    width: 270px;
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 500;
+    margin-bottom: 59px;
+}
+
+.ortalama{
+margin-left: 63px;
+}
+
+.buton{
+    background-color: rgba(56, 42, 225, 1);
+    color: white;
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 350px;
+    height: 55px;
+    text-align: center;
+    align-content: center;
+    text-decoration: none;
+    border-radius: 12px;
+   box-shadow: 0 4px 8px rgba(113, 127, 166, 1);
+   margin-bottom: 20px;
+
+}
+
+.cancel{
+    text-decoration: none;
+    color: rgba(113, 127, 166, 1);
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
